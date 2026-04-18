@@ -57,13 +57,13 @@ Each function includes:
 
 | | |
 | --- | --- |
-| **Description** | |
+| **Description** | Displays the look of page navigation using an array of page numbers from `getPageNumbers`. |
 | **Parameters** | current `int`, total `int`, onPageChange `function` |
-| **Returns** | |
-| **Side-effects** | |
-| **Used in** | |
+| **Returns** | None |
+| **Side-effects** | Updates `#paginationContainer` when on page change. |
+| **Used in** | `renderer.js` (`goToPage`) |
 
-### `attachInhabitantListeners( { handleCloseOnBackdrop, addResidentHistoryLog, loadData })`
+### `attachInhabitantListeners({ handleCloseOnBackdrop, addResidentHistoryLog, loadData })`
 
 | | |
 | --- | --- |
